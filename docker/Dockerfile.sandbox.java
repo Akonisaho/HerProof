@@ -6,7 +6,7 @@
 #     --cap-drop ALL --security-opt no-new-privileges --pids-limit 256 \
 #     --memory 1g --cpus 1 --user 10001:10001 --env HOME=/work \
 #     -v <readonly-input>:/input:ro herproof-sandbox-java
-FROM eclipse-temurin:21-jdk
+FROM eclipse-temurin:24-jdk
 RUN useradd -u 10001 -m runner
 WORKDIR /work
 
